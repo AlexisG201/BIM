@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Management Psychology | YunTech, Spring 2027</title>
+<meta name="description" content="A hands-on BIM elective on why people think, feel and act as they do at work. No mid-term.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Sans:wght@400;600&family=Noto+Sans+TC:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1f2a4d;--paper:#fbfbf8;--mist:#e8ecf4;--teal:#146b58;--amber:#c9821a;--line:#c5ccdb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "IBM Plex Sans","Noto Sans TC",system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15}
+h1{font-size:clamp(2.4rem,8vw,4.4rem);margin:0 0 14px;max-width:11ch}
+h2{font-size:1.9rem;margin:0 0 14px}
+h3{font-size:1.1rem;margin:28px 0 6px}
+header{background:var(--ink);color:#fff;padding:52px 0 36px}
+header p{max-width:54ch;margin:0 0 8px}
+nav{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:20px;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--ink);padding:12px 0;text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+section{padding:44px 0 0;scroll-margin-top:50px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.tracker{background:var(--mist);padding:22px;border-radius:14px}
+.tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:14px 0}
+.tile{font:inherit;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:8px;padding:8px 2px;cursor:pointer;line-height:1.25}
+.tile small{display:block;font-size:.75rem}
+.tile[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.result{font-size:1.15rem;margin:0}
+.result strong{font-family:Fraunces,Georgia,serif;font-size:1.7rem}
+.plain{font:inherit;background:none;border:0;padding:0;color:var(--ink);text-decoration:underline;cursor:pointer}
+table{width:100%;border-collapse:collapse;margin:10px 0}
+th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.week{border-bottom:1px solid var(--line)}
+.week summary{display:grid;grid-template-columns:96px 1fr 20px;gap:12px;padding:12px 0;cursor:pointer;list-style:none}
+.week summary::-webkit-details-marker{display:none}
+.week summary::after{content:"+";font-size:1.4rem;line-height:1.2}
+.week[open] summary::after{content:"−"}
+.when{font-weight:600}.when small{display:block;font-weight:400}
+.flag{display:block;font-size:.85rem;color:var(--teal);font-weight:600}
+.week.next{background:var(--mist);box-shadow:-10px 0 0 var(--mist),10px 0 0 var(--mist)}
+.week dl{display:grid;grid-template-columns:96px 1fr;gap:4px 12px;margin:0 0 16px}
+dt{font-weight:600}dd{margin:0}
+.off{margin:0;padding:8px 0;border-bottom:1px solid var(--line);font-style:italic}
+footer{margin-top:56px;padding:24px 0 40px;border-top:1px solid var(--line)}
+@media(max-width:520px){.tiles{grid-template-columns:repeat(3,1fr)}.week summary{grid-template-columns:72px 1fr 16px}.week dl{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav,.tracker{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Management Psychology</h1>
+<p>Why do people think, feel and act this way at work, and what can you do about it?</p>
+<p>Elective for BIM sophomores and juniors. Mondays 2:00-5:00 PM, February 22 to June 21, 2027. Taught in English. No mid-term.</p>
+</div></header>
+<nav aria-label="Sections"><div class="wrap"><a href="#class">The class</a><a href="#schedule">Schedule</a><a href="#grades">Grades</a><a href="#phone">Phone-free tracker</a><a href="#rules">Class agreement</a></div></nav>
+<main class="wrap">
+
+<section id="class">
+<h2>What happens on Monday</h2>
+<table>
+<tr><th>2:00-2:50</th><td><b>Concept:</b> warm-up, short video, short input and a one-page reading</td></tr>
+<tr><th>3:00-3:50</th><td><b>Lab:</b> games, role-plays and hands-on tasks</td></tr>
+<tr><th>4:00-4:50</th><td><b>Clinic:</b> teams of three discuss a real problem, then you write your own Advice Card</td></tr>
+</table>
+<p>You will learn to explain problems with psychology ideas, give advice with a reason, question persuasion tricks and scams, and compare Taiwan with other countries. There is no textbook to buy.</p>
+<p>In Week 1 you submit a problem from work or student life. It is used without names, so leave out details that could identify anyone.</p>
+</section>
+
+<section id="schedule">
+<h2>Schedule</h2>
+<p><button type="button" class="plain" id="all">Open all weeks</button></p>
+<details class="week" data-date="2027-02-22"><summary><span class="when">Week 1<small>Feb 22</small></span><span class="topic">Evidence and your problem</span></summary><dl><dt>Lab</dt><dd>Personality profile activity</dd><dt>Taiwan link</dt><dd>Blood type and zodiac</dd></dl></details>
+<p class="off">March 1: holiday, no class</p>
+<details class="week" data-date="2027-03-08"><summary><span class="when">Week 2<small>Mar 8</small></span><span class="topic">Personality and self-efficacy</span></summary><dl><dt>Lab</dt><dd>Confidence game</dd><dt>Test</dt><dd>Big Five, Self-Efficacy Scale</dd><dt>Taiwan link</dt><dd>Part-time jobs</dd></dl></details>
+<details class="week" data-date="2027-03-15"><summary><span class="when">Week 3<small>Mar 15</small></span><span class="topic">Bias and hiring</span></summary><dl><dt>Lab</dt><dd>Résumé rating and mock interview</dd><dt>Test</dt><dd>Implicit Association Test</dd><dt>Taiwan link</dt><dd>Local résumés</dd></dl></details>
+<details class="week" data-date="2027-03-22"><summary><span class="when">Week 4<small>Mar 22</small></span><span class="topic">Burnout and boundaries<span class="flag">Reflection 1 due</span></span></summary><dl><dt>Lab</dt><dd>Self, team and company plan</dd><dt>Test</dt><dd>過勞量表</dd><dt>Taiwan link</dt><dd>After-hours LINE messages</dd></dl></details>
+<details class="week" data-date="2027-03-29"><summary><span class="when">Week 5<small>Mar 29</small></span><span class="topic">Persuasion and manipulation</span></summary><dl><dt>Lab</dt><dd>Hidden Persuader</dd><dt>Taiwan link</dt><dd>Shopping app timers</dd></dl></details>
+<p class="off">April 5: holiday, no class</p>
+<details class="week" data-date="2027-04-12"><summary><span class="when">Week 6<small>Apr 12</small></span><span class="topic">Deepfakes, phishing and digital trust</span></summary><dl><dt>Lab</dt><dd>Spot the Scammer; Verify or Fall</dd><dt>Test</dt><dd>Phishing quiz</dd><dt>Taiwan link</dt><dd>165 fraud data</dd></dl></details>
+<details class="week" data-date="2027-04-19"><summary><span class="when">Week 7<small>Apr 19</small></span><span class="topic">Speaking up and face<span class="flag">Reflection 2 due</span></span></summary><dl><dt>Lab</dt><dd>Tell the manager</dd><dt>Test</dt><dd>Team safety scale</dd><dt>Taiwan link</dt><dd>Workplace bullying rules</dd></dl></details>
+<details class="week" data-date="2027-04-26"><summary><span class="when">Week 8<small>Apr 26</small></span><span class="topic">Authentic leadership</span></summary><dl><dt>Lab</dt><dd>Project crisis role-play</dd><dt>Taiwan link</dt><dd>Family-business boss</dd></dl></details>
+<details class="week" data-date="2027-05-03"><summary><span class="when">Week 9<small>May 3</small></span><span class="topic">Dark Triad and fake reviews</span></summary><dl><dt>Lab</dt><dd>Credit Thief; review check</dd><dt>Test</dt><dd>Optional Dark Triad test</dd><dt>Taiwan link</dt><dd>Paid online reviews</dd></dl></details>
+<details class="week" data-date="2027-05-10"><summary><span class="when">Week 10<small>May 10</small></span><span class="topic">Teams and groupthink<span class="flag">Reflection 3 due</span></span></summary><dl><dt>Lab</dt><dd>Groupthink Jury</dd><dt>Taiwan link</dt><dd>學長姐 culture</dd></dl></details>
+<details class="week" data-date="2027-05-17"><summary><span class="when">Week 11<small>May 17</small></span><span class="topic">Negotiation and hiring</span></summary><dl><dt>Lab</dt><dd>Cross-cultural negotiation</dd><dt>Taiwan link</dt><dd>Internship hours and duties</dd></dl></details>
+<details class="week" data-date="2027-05-24"><summary><span class="when">Week 12<small>May 24</small></span><span class="topic">AI personalisation and privacy</span></summary><dl><dt>Lab</dt><dd>Ethics Tribunal</dd><dt>Taiwan link</dt><dd>LINE and shopping suggestions</dd></dl></details>
+<details class="week" data-date="2027-05-31"><summary><span class="when">Week 13<small>May 31</small></span><span class="topic">Algorithms as managers<span class="flag">Reflection 4 due</span></span></summary><dl><dt>Lab</dt><dd>Delivery platform simulation</dd><dt>Taiwan link</dt><dd>Delivery workers law</dd></dl></details>
+<details class="week" data-date="2027-06-07"><summary><span class="when">Week 14<small>Jun 7</small></span><span class="topic">Moral emotions, greenwashing and boycotts<span class="flag">Advice Fair problem given to pairs</span></span></summary><dl><dt>Lab</dt><dd>Boycott or forgive?</dd><dt>Test</dt><dd>VIA survey</dd><dt>Taiwan link</dt><dd>胖達人 “natural bread” case</dd></dl></details>
+<details class="week" data-date="2027-06-14"><summary><span class="when">Week 15<small>Jun 14</small></span><span class="topic">Gen Z at work: myths and evidence<span class="flag">Reflection 5 due</span></span></summary><dl><dt>Lab</dt><dd>Test the claim; Fair practice</dd><dt>Taiwan link</dt><dd>草莓族 and 躺平</dd></dl></details>
+<details class="week" data-date="2027-06-21"><summary><span class="when">Week 16<small>Jun 21</small></span><span class="topic">Final Showcase<span class="flag">Advice Fair</span></span></summary><dl><dt>Lab</dt><dd>Advice Fair</dd><dt>Taiwan link</dt><dd>Real student problems</dd></dl></details>
+
+<p><b>Tests are for reflection, not diagnosis.</b> Sharing results is optional and results are never graded. You may skip any test and use a sample profile.</p>
+</section>
+
+<section id="grades">
+<h2>Grades</h2>
+<table>
+<tr><th>Component</th><th>Standard</th><th>With 14+ phone-free weeks</th></tr>
+<tr><td>Phone-free challenge</td><td>up to 20%</td><td>26%</td></tr>
+<tr><td>Reflections</td><td>5 × 6% = 30%</td><td>4 × 6% = 24%</td></tr>
+<tr><td>Clinic Advice Cards</td><td>20%</td><td>20%</td></tr>
+<tr><td>Advice Fair, pair</td><td>20%</td><td>20%</td></tr>
+<tr><td>Advice Fair, individual</td><td>10%</td><td>10%</td></tr>
+</table>
+<h3>Reflections</h3>
+<p>About 150 words on one course activity since the last deadline: What did I notice? What did I try? What happened, and what would I change? Submit on TronClass by 11:59 PM on March 22, April 19, May 10, May 31 and June 14.</p>
+<p>With 14 phone-free weeks by June 14, you skip Reflection 5. With 13, you may wait until June 21, 11:59 PM: skip it if you stay phone-free that day, or submit it that night.</p>
+<h3>Clinic Advice Cards</h3>
+<p>In the last 10 minutes of Clinic, write the problem, your advice and one reason. Cards are marked in Weeks 2-15, and your best 10 of 14 count.</p>
+<table><tr><th>0 points</th><td>Not submitted</td></tr><tr><th>1 point</th><td>Advice and a reason</td></tr><tr><th>2 points</th><td>The reason correctly uses the week’s idea or evidence</td></tr></table>
+<h3>Advice Fair, June 21</h3>
+<p>Each pair receives a new problem on June 7 and makes a one-page poster. One partner presents while the other visits posters and asks questions, then you swap. Each presenter gets one new “what if” question. Notes are allowed.</p>
+<table><tr><th>Pair: diagnosis supported by evidence</th><td>8%</td></tr><tr><th>Pair: practical advice that fits Taiwan</th><td>8%</td></tr><tr><th>Pair: asking and answering questions</th><td>4%</td></tr><tr><th>Individual: your “what if” answer</th><td>10%</td></tr></table>
+</section>
+
+<section id="phone">
+<h2>Phone-free tracker</h2>
+<p>The challenge is voluntary. A phone-free week means no phone during all three lessons that Monday; the two 10-minute breaks are fine. Weeks do not need to be consecutive. Exceptions are allowed for medical needs, emergencies and language support, so tell the instructor.</p>
+<table><tr><th>Phone-free weeks</th><td>0-5</td><td>6-8</td><td>9-10</td><td>11-13</td><td>14-15</td></tr><tr><th>Mark</th><td>0%</td><td>10%</td><td>15%</td><td>20%</td><td>26%</td></tr></table>
+<div class="tracker">
+<p>Tap each week you stayed phone-free. This is your own note, saved only in this browser. The instructor’s record decides your mark.</p>
+<div class="tiles"><button type="button" class="tile" aria-pressed="false" data-w="2"><b>W2</b><small>Mar 8</small></button><button type="button" class="tile" aria-pressed="false" data-w="3"><b>W3</b><small>Mar 15</small></button><button type="button" class="tile" aria-pressed="false" data-w="4"><b>W4</b><small>Mar 22</small></button><button type="button" class="tile" aria-pressed="false" data-w="5"><b>W5</b><small>Mar 29</small></button><button type="button" class="tile" aria-pressed="false" data-w="6"><b>W6</b><small>Apr 12</small></button><button type="button" class="tile" aria-pressed="false" data-w="7"><b>W7</b><small>Apr 19</small></button><button type="button" class="tile" aria-pressed="false" data-w="8"><b>W8</b><small>Apr 26</small></button><button type="button" class="tile" aria-pressed="false" data-w="9"><b>W9</b><small>May 3</small></button><button type="button" class="tile" aria-pressed="false" data-w="10"><b>W10</b><small>May 10</small></button><button type="button" class="tile" aria-pressed="false" data-w="11"><b>W11</b><small>May 17</small></button><button type="button" class="tile" aria-pressed="false" data-w="12"><b>W12</b><small>May 24</small></button><button type="button" class="tile" aria-pressed="false" data-w="13"><b>W13</b><small>May 31</small></button><button type="button" class="tile" aria-pressed="false" data-w="14"><b>W14</b><small>Jun 7</small></button><button type="button" class="tile" aria-pressed="false" data-w="15"><b>W15</b><small>Jun 14</small></button><button type="button" class="tile" aria-pressed="false" data-w="16"><b>W16</b><small>Jun 21</small></button></div>
+<p class="result" aria-live="polite" id="result"></p>
+<p><button type="button" class="plain" id="clear">Clear my weeks</button></p>
+</div>
+</section>
+
+<section id="rules">
+<h2>Class agreement</h2>
+<ul>
+<li>Discuss behaviour. Do not diagnose or label classmates or real people.</li>
+<li>Share personal experiences only if you want to.</li>
+<li>Keep other people’s problems private.</li>
+<li>Never send fake scam messages to people or make deepfakes of real people.</li>
+</ul>
+</section>
+</main>
+<footer><div class="wrap">Asst. Prof. Goh Phaik Imm (Alexis), Office MA309. National Yunlin University of Science and Technology. The schedule may change, with notice in advance.</div></footer>
+<script>
+const KEY="mp2027-phone";
+let on=new Set();
+try{on=new Set(JSON.parse(localStorage.getItem(KEY)||"[]"))}catch(e){}
+const tiles=[...document.querySelectorAll(".tile")];
+function draw(){
+  tiles.forEach(t=>t.setAttribute("aria-pressed",on.has(t.dataset.w)));
+  const n=on.size, mark=n>=14?26:n>=11?20:n>=9?15:n>=6?10:0;
+  const next=[6,9,11,14].find(x=>x>n);
+  document.getElementById("result").innerHTML=`<strong>${mark}%</strong> with ${n} phone-free week${n===1?"":"s"}. Reflections to write: ${n>=14?4:5}. `+(next?`${next-n} more to reach the next step.`:"You have reached the top step.");
+  try{localStorage.setItem(KEY,JSON.stringify([...on]))}catch(e){}
+}
+tiles.forEach(t=>t.onclick=()=>{const w=t.dataset.w;on.has(w)?on.delete(w):on.add(w);draw()});
+document.getElementById("clear").onclick=()=>{on.clear();draw()};
+const weeks=[...document.querySelectorAll(".week")], all=document.getElementById("all");
+all.onclick=()=>{const open=weeks.some(w=>!w.open);weeks.forEach(w=>w.open=open);all.textContent=open?"Close all weeks":"Open all weeks"};
+const d=new Date(), today=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const nx=weeks.find(w=>w.dataset.date>=today);
+if(nx&&today>="2027-02-22"){nx.classList.add("next");nx.open=true}
+draw();
+</script>
+</body>
+</html>
